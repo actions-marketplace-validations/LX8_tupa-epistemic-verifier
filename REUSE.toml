@@ -1,6 +1,6 @@
 version = 1
 SPDX-PackageName = "tupa-epistemic-verifier"
-SPDX-PackageSupplier = "Alexei Lemos Cavalcante Ferreira <ferreira.alexei@gmail.com>"
+SPDX-PackageSupplier = "Lx8 Labs <alexei@lx8labs.com>"
 SPDX-PackageDownloadLocation = "https://github.com/LX8/tupa-epistemic-verifier"
 
 [[annotations]]
@@ -9,7 +9,6 @@ path = [
     "tests/**",
     "pwa/index.html",
     "pwa/sw.js",
-    "lean/*.lean",
     "lean/lakefile.toml",
     "upstream-contributions/**/*.lean",
     "upstream-contributions/**/*.sh",
@@ -21,21 +20,30 @@ path = [
     ".github/**",
 ]
 precedence = "aggregate"
-SPDX-FileCopyrightText = "2026 Alexei Lemos Cavalcante Ferreira <ferreira.alexei@gmail.com>"
-SPDX-License-Identifier = "GPL-3.0-or-later"
+SPDX-FileCopyrightText = "2026 Alexei Lemos Cavalcante Ferreira <alexei@lx8labs.com>"
+SPDX-License-Identifier = "AGPL-3.0-or-later"
+
+[[annotations]]
+path = [
+    "lean/*.lean",
+]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Alexei Lemos Cavalcante Ferreira <alexei@lx8labs.com>"
+SPDX-License-Identifier = "AGPL-3.0-or-later"
 
 [[annotations]]
 path = [
     "paper/**",
 ]
 precedence = "aggregate"
-SPDX-FileCopyrightText = "2026 Alexei Lemos Cavalcante Ferreira <ferreira.alexei@gmail.com>"
+SPDX-FileCopyrightText = "2026 Alexei Lemos Cavalcante Ferreira <alexei@lx8labs.com>"
 SPDX-License-Identifier = "CC-BY-4.0"
 
 [[annotations]]
 path = [
     "README.md",
     "CHANGELOG.md",
+    "CODE_OF_CONDUCT.md",
     "CONTRIBUTING.md",
     "SECURITY.md",
     "ETHICS.md",
@@ -45,7 +53,7 @@ path = [
     "upstream-contributions/**/*.md",
 ]
 precedence = "aggregate"
-SPDX-FileCopyrightText = "2026 Alexei Lemos Cavalcante Ferreira <ferreira.alexei@gmail.com>"
+SPDX-FileCopyrightText = "2026 Alexei Lemos Cavalcante Ferreira <alexei@lx8labs.com>"
 SPDX-License-Identifier = "CC-BY-SA-4.0"
 
 [[annotations]]
@@ -65,5 +73,5 @@ path = [
     "upstream-contributions/**/lean-toolchain",
 ]
 precedence = "aggregate"
-SPDX-FileCopyrightText = "2026 Alexei Lemos Cavalcante Ferreira <ferreira.alexei@gmail.com>"
+SPDX-FileCopyrightText = "2026 Alexei Lemos Cavalcante Ferreira <alexei@lx8labs.com>"
 SPDX-License-Identifier = "CC0-1.0"
